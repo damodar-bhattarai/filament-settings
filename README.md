@@ -239,6 +239,8 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 
 - [Damodar Bhattarai](https://github.com/damodar-bhattarai)
 
+Maintainer website: [Damodar Bhattarai](https://damodar.dev/about). For custom application work, see [Laravel and Filament development](https://damodar.dev/services/laravel-filament).
+
 ## License
 
 The MIT License (MIT). Please see [License File](LICENSE) for more information.
